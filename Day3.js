@@ -64,8 +64,10 @@ console . log (checkScore(score=100));
 const tests = ["login test", "checkout test", "search test"];
 
 tests.forEach((test, i) => {
-  console.log(i + 1 + ". " + test);
+  //console.log(i + 1 + ". " + test);
+  console.log(i + 9 + "." + test);
 });
 
 const loginTests = tests.filter(t => t.includes("login"));
 console.log(loginTests);
+
